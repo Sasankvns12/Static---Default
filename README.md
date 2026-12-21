@@ -1,4 +1,4 @@
-# Static & Default
+# Static & Default Project
 A hands-on bank network implementation project built and documented in GNS3 and on real Cisco devices. This project focuses on static routing and default routing across a bank LAN and multiple upstream routers. It does not use OSPF, EIGRP, or BGP in the routing configuration.
 
 **Important:** The GNS3 address plan below is read from the topology screenshot. The physical-rack/whiteboard labels are not all clear, so confirm real-device interface names, cabling, and IP addresses before applying commands.
